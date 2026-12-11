@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MD Engine – Software Server Pulsa | Sewa 6 Bulan Rp 500.000</title>
+<meta name="description" content="Punya server pulsa sendiri tanpa modal besar. Software server pulsa MD Engine: sewa 6 bulan Rp 500.000 atau lisensi full Rp 5.500.000, dengan pendampingan setup sampai jalan.">
+<meta property="og:title" content="MD Engine – Server Pulsa Sendiri, Mulai Rp 500.000">
+<meta property="og:description" content="Jualan pulsa, paket data, token PLN, PPOB dan produk digital dari server sendiri. Sewa 6 bulan Rp 500.000, support penuh sampai jalan.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0B1B33; --blue:#1747D6; --blue-d:#0F34A5; --paper:#F3F6FB;
+  --amber:#FFB400; --green:#12A150; --line:#D9E1EE; --muted:#51607A;
+  --display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --body:"Figtree","Segoe UI",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:#fff;line-height:1.6;font-size:17px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--display);line-height:1.1;letter-spacing:-.02em}
+.btn{display:inline-block;padding:14px 26px;border-radius:10px;font-weight:700;text-decoration:none;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-wa{background:var(--amber);color:var(--ink)}
+.btn-wa:hover{background:#ffc42e}
+.btn-ghost{border:2px solid rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+
+/* Hero */
+.hero{background:var(--blue);color:#fff;padding:28px 0 96px}
+.brand{font-family:var(--display);font-weight:800;font-size:1.25rem;margin-bottom:64px}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.4rem,5.2vw,4rem);font-weight:800;margin-bottom:22px}
+.hero p.lead{font-size:1.15rem;color:#DCE6FF;max-width:34em;margin-bottom:32px}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap}
+
+/* Struk */
+.struk{position:relative;background:#FFFDF6;color:#222;border-radius:6px 6px 0 0;padding:26px 24px 30px;font-family:"Courier New",ui-monospace,monospace;font-size:.92rem;box-shadow:0 24px 50px rgba(5,20,70,.35);transform:rotate(1.5deg)}
+.struk::after{content:"";position:absolute;left:0;right:0;bottom:-8px;height:8px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='8'%3E%3Cpath d='M0 0h16L8 8z' fill='%23FFFDF6'/%3E%3C/svg%3E") repeat-x}
+.struk h3{font-family:inherit;font-size:1rem;text-align:center;letter-spacing:0;margin-bottom:4px}
+.struk .sub{text-align:center;color:#777;font-size:.8rem;border-bottom:2px dashed #bbb;padding-bottom:12px;margin-bottom:12px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:7px 0}
+.row b{color:var(--green)}
+.struk .foot{border-top:2px dashed #bbb;margin-top:10px;padding-top:12px;text-align:center;color:#777;font-size:.8rem}
+@media (prefers-reduced-motion:no-preference){
+  .row{animation:muncul .5s ease-out both}
+  .row:nth-of-type(1){animation-delay:.3s}.row:nth-of-type(2){animation-delay:.9s}
+  .row:nth-of-type(3){animation-delay:1.5s}.row:nth-of-type(4){animation-delay:2.1s}
+  @keyframes muncul{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+}
+
+/* Section umum */
+section{padding:88px 0}
+.alt{background:var(--paper)}
+h2{font-size:clamp(1.8rem,3.4vw,2.6rem);font-weight:800;margin-bottom:14px}
+.intro{color:var(--muted);max-width:38em;margin-bottom:40px}
+
+/* Produk */
+.produk{display:flex;flex-wrap:wrap;gap:12px}
+.produk li{list-style:none;background:#fff;border:1px solid var(--line);border-radius:999px;padding:10px 20px;font-weight:600}
+.produk li::before{content:"✓";color:var(--green);margin-right:8px;font-weight:800}
+
+/* Harga */
+.harga{display:grid;grid-template-columns:1.2fr 1fr;gap:24px;align-items:start}
+.plan{background:#fff;border:1px solid var(--line);border-radius:16px;padding:36px}
+.plan.sewa{border:3px solid var(--blue);padding:40px 36px;position:relative}
+.badge{position:absolute;top:-16px;left:32px;background:var(--blue);color:#fff;font-weight:700;font-size:.85rem;padding:5px 14px;border-radius:999px}
+.plan h3{font-size:1.3rem;margin-bottom:8px}
+.price{font-family:var(--display);font-weight:800;font-size:clamp(2.2rem,4vw,3.1rem);letter-spacing:-.03em}
+.price small{font-family:var(--body);font-size:1rem;font-weight:500;color:var(--muted);letter-spacing:0}
+.hint{color:var(--muted);font-size:.95rem;margin:4px 0 22px}
+.plan ul{list-style:none;margin-bottom:28px}
+.plan li{padding:7px 0 7px 28px;position:relative}
+.plan li::before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:800}
+.plan .btn{display:block;text-align:center}
+.btn-blue{background:var(--blue);color:#fff}
+.btn-blue:hover{background:var(--blue-d)}
+.btn-line{border:2px solid var(--ink);color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:#fff}
+
+/* Cocok untuk */
+.cocok{display:grid;grid-template-columns:repeat(3,1fr)}
+.cocok div{padding:0 28px;border-left:3px solid var(--blue)}
+.cocok div+div{margin-left:0}
+.cocok h3{font-size:1.2rem;margin-bottom:8px}
+.cocok p{color:var(--muted)}
+
+/* Langkah */
+.langkah{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:l}
+.langkah li{counter-increment:l;border-top:3px solid var(--ink);padding-top:16px}
+.langkah li::before{content:counter(l);display:block;font-family:var(--display);font-weight:800;font-size:2rem;color:var(--blue);margin-bottom:4px}
+.langkah b{display:block;margin-bottom:4px}
+.langkah span{color:var(--muted);font-size:.95rem}
+
+/* CTA akhir */
+.final{background:var(--ink);color:#fff;text-align:center}
+.final h2{max-width:20em;margin:0 auto 16px}
+.final p{color:#B8C4DB;margin-bottom:30px}
+.final .num{display:block;margin-top:18px;font-weight:600;color:#B8C4DB}
+footer{background:#07122A;color:#8C9BB8;padding:28px 0;font-size:.92rem}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:#fff}
+
+.wa-float{display:none}
+@media(max-width:860px){
+  .hero-grid,.harga{grid-template-columns:1fr}
+  .cocok{grid-template-columns:1fr;gap:28px}
+  .langkah{grid-template-columns:1fr 1fr}
+  .brand{margin-bottom:40px}
+  .struk{transform:none}
+  section{padding:64px 0}
+  .wa-float{display:block;position:fixed;right:16px;bottom:16px;z-index:10;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+}
+@media(max-width:480px){.langkah{grid-template-columns:1fr}.plan,.plan.sewa{padding:30px 22px}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand">MD Engine</div>
+    <div class="hero-grid">
+      <div>
+        <h1>Punya server pulsa sendiri, mulai dari Rp 500.000.</h1>
+        <p class="lead">MD Engine adalah software server pulsa yang sudah dipakai dan terbukti stabil. Jualan pulsa, paket data, token PLN, PPOB, dan produk digital lain dari satu sistem milik Anda, tanpa modal besar di awal.</p>
+        <div class="cta-row">
+          <a class="btn btn-wa" href="https://wa.me/628562501188?text=Halo%2C%20saya%20tertarik%20dengan%20promo%20sewa%20MD%20Engine" target="_blank" rel="noopener">Chat WhatsApp</a>
+          <a class="btn btn-ghost" href="#harga">Lihat harga</a>
+        </div>
+      </div>
+      <div>
+        <div class="struk" role="img" aria-label="Ilustrasi struk transaksi pulsa, paket data, token PLN dan PPOB berstatus sukses">
+          <h3>SERVER PULSA ANDA</h3>
+          <div class="sub">Ilustrasi transaksi</div>
+          <div class="row"><span>Pulsa 10.000</span><b>SUKSES</b></div>
+          <div class="row"><span>Paket Data 5 GB</span><b>SUKSES</b></div>
+          <div class="row"><span>Token PLN 100.000</span><b>SUKSES</b></div>
+          <div class="row"><span>PPOB BPJS</span><b>SUKSES</b></div>
+          <div class="foot">Berjalan otomatis, 24 jam</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section>
+  <div class="wrap">
+    <h2>Satu server, banyak produk untuk dijual</h2>
+    <p class="intro">Anda tidak perlu mengurus banyak aplikasi terpisah. Semua produk digital dijalankan dari server pulsa MD Engine.</p>
+    <ul class="produk">
+      <li>Pulsa</li><li>Paket Data</li><li>Token PLN</li><li>PPOB</li><li>Produk digital lainnya</li>
+    </ul>
+  </div>
+</section>
+
+<section class="alt" id="harga">
+  <div class="wrap">
+    <h2>Pilih cara mulai yang sesuai modal Anda</h2>
+    <p class="intro">Mau coba dulu dengan biaya ringan, atau langsung punya sendiri selamanya. Dua-duanya bisa.</p>
+    <div class="harga">
+      <article class="plan sewa">
+        <span class="badge">Promo sistem sewa</span>
+        <h3>Sewa 6 Bulan</h3>
+        <div class="price">Rp 500.000 <small>/ 6 bulan</small></div>
+        <p class="hint">Sekitar Rp 83 ribu per bulan, support penuh sampai sistem berjalan.</p>
+        <ul>
+          <li>Support penuh sampai sistem benar-benar jalan</li>
+          <li>Dibantu setup server dan konfigurasi</li>
+          <li>Pendampingan uji coba transaksi</li>
+          <li>Konsultasi teknis selama masa sewa</li>
+        </ul>
+        <a class="btn btn-blue" href="https://wa.me/628562501188?text=Halo%2C%20saya%20mau%20ambil%20promo%20sewa%206%20bulan%20MD%20Engine" target="_blank" rel="noopener">Ambil promo sewa</a>
+      </article>
+      <article class="plan">
+        <h3>Lisensi Full</h3>
+        <div class="price">Rp 5.500.000 <small>sekali bayar</small></div>
+        <p class="hint">Cocok jika Anda sudah yakin menjalankan bisnis jangka panjang.</p>
+        <ul>
+          <li>Lisensi penuh, bayar satu kali</li>
+          <li>Tanpa biaya sewa berulang</li>
+          <li>Konsultasikan kebutuhan Anda lewat WhatsApp</li>
+        </ul>
+        <a class="btn btn-line" href="https://wa.me/628562501188?text=Halo%2C%20saya%20mau%20tanya%20lisensi%20full%20MD%20Engine" target="_blank" rel="noopener">Tanya lisensi full</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Cocok untuk siapa?</h2>
+    <p class="intro">Dari yang baru mau mulai sampai yang ingin berkembang.</p>
+    <div class="cocok">
+      <div><h3>Pemula</h3><p>Ingin mulai bisnis pulsa tanpa modal besar dan butuh pendampingan dari awal.</p></div>
+      <div><h3>Konter pulsa</h3><p>Ingin punya server sendiri, tidak bergantung pada server pihak lain.</p></div>
+      <div><h3>Agen</h3><p>Ingin naik level menjadi master dealer dengan sistem yang bisa dikembangkan.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>Dari chat sampai transaksi pertama</h2>
+    <p class="intro">Anda tidak dibiarkan sendirian. Kami dampingi sampai server benar-benar jalan.</p>
+    <ol class="langkah">
+      <li><b>Hubungi kami</b><span>Ceritakan kebutuhan dan pilih sewa atau lisensi.</span></li>
+      <li><b>Setup server</b><span>Kami bantu instalasi dan konfigurasi.</span></li>
+      <li><b>Uji coba transaksi</b><span>Kami dampingi transaksi percobaan sampai lancar.</span></li>
+      <li><b>Mulai berjualan</b><span>Konsultasi teknis tetap tersedia selama masa sewa.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>Minat atau ingin tanya-tanya dulu?</h2>
+    <p>Chat saja, tanpa kewajiban. Kami jawab kebutuhan dan kendala Anda.</p>
+    <a class="btn btn-wa" href="https://wa.me/628562501188?text=Halo%2C%20saya%20mau%20tanya-tanya%20tentang%20MD%20Engine" target="_blank" rel="noopener">Chat WhatsApp 0856-2501-188</a>
+    <span class="num">Atau lihat <a href="https://www.md-engine.com/2012/05/download-md-engine.html" target="_blank" rel="noopener">halaman resmi MD Engine</a></span>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© MD Engine – Software Server Pulsa</span>
+    <span><a href="https://md-engine.com" target="_blank" rel="noopener">md-engine.com</a> · <a href="https://drive.google.com/drive/folders/0B85VCD16b1bDQmJjS0VtSWctLTQ" target="_blank" rel="noopener">Unduh software</a></span>
+  </div>
+</footer>
+
+<a class="btn btn-wa wa-float" href="https://wa.me/628562501188?text=Halo%2C%20saya%20tertarik%20dengan%20MD%20Engine" target="_blank" rel="noopener">Chat WhatsApp</a>
+</body>
+</html>
